@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Diri </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#1e40af', /* Warna biru utama */
+                        'secondary-gray': '#f3f4f6', /* Warna abu-abu sekunder */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-100 p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-xl overflow-hidden">
+        
+        <header class="p-8 text-center bg-primary-blue text-white">
+            <div class="mx-auto w-32 h-32 rounded-full overflow-hidden ring-4 ring-white ring-offset-2 ring-offset-primary-blue mb-4">
+                <img class="object-cover w-full h-full" src="fadlan.jpg" alt="Foto Profil">
+            </div>
+            <h1 class="text-3xl font-bold">Muhammad Fadlan Ramadhan</h1>
+            <p class="text-xl font-light opacity-90">Jabatan Saya</p>
+        </header>
+
+        <main class="p-6 md:p-10 grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <div class="lg:col-span-1 space-y-8">
+
+                <section class="p-6 bg-secondary-gray rounded-lg shadow-md">
+                    <h2 class="text-xl font-semibold mb-4 text-primary-blue border-b pb-2 border-primary-blue">Kontak</h2>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center">
+                            <span class="w-6 h-6 mr-3 text-primary-blue">📧</span>
+                            <span>fadlan09@gmail.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-6 h-6 mr-3 text-primary-blue">📱</span>
+                            <span>+62 812-3456-7890</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-6 h-6 mr-3 text-primary-blue">📍</span>
+                            <span>Jakarta, Indonesia</span>
+                        </li>
+                    </ul>
+                </section>
+                
+                <section class="p-6 bg-secondary-gray rounded-lg shadow-md">
+                    <h2 class="text-xl font-semibold mb-4 text-primary-blue border-b pb-2 border-primary-blue">Tentang Saya</h2>
+                    <p class="text-gray-700 text-sm">
+                      Saya adalah Siswa smk media Informatika yang mengambil jurusan rpl dan saya juga atlet sepak bola.
+                    </p>
+                </section>
+            </div>
+
+            <div class="lg:col-span-2 space-y-8">
+                
+                <section>
+                    <h2 class="text-2xl font-bold mb-4 text-gray-800 border-b-2 pb-1 border-primary-blue">Keahlian dalam bidang it</h2>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-green-500 text-white text-sm px-3 py-1 rounded-full hover:bg-green-600 transition duration-300">HTML5</span>
+                        <span class="bg-green-500 text-white text-sm px-3 py-1 rounded-full hover:bg-green-600 transition duration-300">CSS3/Tailwind</span>
+                        <span class="bg-green-500 text-white text-sm px-3 py-1 rounded-full hover:bg-green-600 transition duration-300">JavaScript</span>
+                        <span class="bg-green-500 text-white text-sm px-3 py-1 rounded-full hover:bg-green-600 transition duration-300">Figma</span>
+                        <span class="bg-green-500 text-white text-sm px-3 py-1 rounded-full hover:bg-green-600 transition duration-300">Manajemen Proyek</span>
+                    </div>
+                </section>
+                
+                <hr class="border-gray-300">
+
+                <section>
+                    <h2 class="text-2xl font-bold mb-4 text-gray-800 border-b-2 pb-1 border-primary-blue">Pendidikan</h2>
+                    <div class="space-y-4">
+                        <div class="border-l-4 border-primary-blue pl-4">
+                            <h3 class="text-lg font-semibold text-gray-800">Institut teknologi bandung</h3>
+                            <p class="text-primary-blue text-sm font-medium">Sarjana Teknik Informatika</p>
+                            <p class="text-gray-500 text-xs">2027- 2030</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-4">
+                            <h3 class="text-lg font-semibold text-gray-800">Smk mediai Informatika</h3>
+                            <p class="text-gray-700 text-sm font-medium">RPL</p>
+                            <p class="text-gray-500 text-xs">2020- 2023</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+        
+    </div>
+</body>
+</html>
